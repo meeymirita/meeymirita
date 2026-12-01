@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="images/banner.png" width="100%" alt="banner"/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=E91E9C&center=true&vCenter=true&width=560&lines=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%21+%D0%AF+Mira+%F0%9F%8C%B8;Backend+%2F+Fullstack+Developer;Laravel+%2B+Vue+%2B+TypeScript+%3C3;%D0%9F%D0%B8%D1%88%D1%83+%D0%BA%D0%BE%D0%B4%2C+%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9+%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D0%B5%D1%82+%E2%9C%A8" alt="typing-svg" />
 
 </div>
