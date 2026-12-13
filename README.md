@@ -33,7 +33,8 @@
 
 | | | |
 |:---:|:---:|:---:|
-| [![Laravel](https://img.shields.io/badge/-Laravel-111?style=for-the-badge&logo=Laravel&color=FF2D20&logoColor=white)](https://laravel.com/) | [![PHP](https://img.shields.io/badge/-PHP-111?style=for-the-badge&logo=PHP&color=777BB4&logoColor=white)](https://www.php.net/) | [![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-111?style=for-the-badge&logo=RabbitMQ&color=FF6600&logoColor=white)](https://www.rabbitmq.com/) |
+| [![Laravel](https://img.shields.io/badge/-Laravel-111?style=for-the-badge&logo=Laravel&color=FF2D20&logoColor=white)](https://laravel.com/) | [![PHP](https://img.shields.io/badge/-PHP-111?style=for-the-badge&logo=PHP&color=777BB4&logoColor=white)](https://www.php.net/) | [![NestJS](https://img.shields.io/badge/-NestJS-111?style=for-the-badge&logo=NestJS&color=E0234E&logoColor=white)](https://nestjs.com/) |
+| [![Prisma](https://img.shields.io/badge/-Prisma-111?style=for-the-badge&logo=Prisma&color=2D3748&logoColor=white)](https://www.prisma.io/) | [![Kafka](https://img.shields.io/badge/-Kafka-111?style=for-the-badge&logo=ApacheKafka&color=231F20&logoColor=white)](https://kafka.apache.org/) | [![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-111?style=for-the-badge&logo=RabbitMQ&color=FF6600&logoColor=white)](https://www.rabbitmq.com/) |
 | [![Redis](https://img.shields.io/badge/-Redis-111?style=for-the-badge&logo=Redis&color=DC382D&logoColor=white)](https://redis.io/) | [![Vue.js](https://img.shields.io/badge/-Vue.js-111?style=for-the-badge&logo=Vue.js&color=4FC08D&logoColor=white)](https://vuejs.org/) | [![TypeScript](https://img.shields.io/badge/-TypeScript-111?style=for-the-badge&logo=TypeScript&color=3178C6&logoColor=white)](https://www.typescriptlang.org/) |
 
 </div>
