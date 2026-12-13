@@ -33,8 +33,8 @@
 
 | | | |
 |:---:|:---:|:---:|
-| <img src="images/laravel.png" width="270" alt="Laravel"/><br>[![Laravel](https://img.shields.io/badge/-Laravel-111?style=for-the-badge&logo=Laravel&color=FF2D20&logoColor=white)](https://laravel.com/) | <img src="images/php.png" width="270" alt="PHP"/><br>[![PHP](https://img.shields.io/badge/-PHP-111?style=for-the-badge&logo=PHP&color=777BB4&logoColor=white)](https://www.php.net/) | <img src="images/rabbitmq.png" width="270" alt="RabbitMQ"/><br>[![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-111?style=for-the-badge&logo=RabbitMQ&color=FF6600&logoColor=white)](https://www.rabbitmq.com/) |
-| <img src="images/redis.png" width="270" alt="Redis"/><br>[![Redis](https://img.shields.io/badge/-Redis-111?style=for-the-badge&logo=Redis&color=DC382D&logoColor=white)](https://redis.io/) | <img src="images/vue.png" width="270" alt="Vue.js"/><br>[![Vue.js](https://img.shields.io/badge/-Vue.js-111?style=for-the-badge&logo=Vue.js&color=4FC08D&logoColor=white)](https://vuejs.org/) | <img src="images/typescript.png" width="270" alt="TypeScript"/><br>[![TypeScript](https://img.shields.io/badge/-TypeScript-111?style=for-the-badge&logo=TypeScript&color=3178C6&logoColor=white)](https://www.typescriptlang.org/) |
+| [![Laravel](https://img.shields.io/badge/-Laravel-111?style=for-the-badge&logo=Laravel&color=FF2D20&logoColor=white)](https://laravel.com/) | [![PHP](https://img.shields.io/badge/-PHP-111?style=for-the-badge&logo=PHP&color=777BB4&logoColor=white)](https://www.php.net/) | [![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-111?style=for-the-badge&logo=RabbitMQ&color=FF6600&logoColor=white)](https://www.rabbitmq.com/) |
+| [![Redis](https://img.shields.io/badge/-Redis-111?style=for-the-badge&logo=Redis&color=DC382D&logoColor=white)](https://redis.io/) | [![Vue.js](https://img.shields.io/badge/-Vue.js-111?style=for-the-badge&logo=Vue.js&color=4FC08D&logoColor=white)](https://vuejs.org/) | [![TypeScript](https://img.shields.io/badge/-TypeScript-111?style=for-the-badge&logo=TypeScript&color=3178C6&logoColor=white)](https://www.typescriptlang.org/) |
 
 </div>
 
