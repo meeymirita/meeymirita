@@ -102,7 +102,7 @@ MySQL, оптимизация SQL-запросов, рефакторинг legac
 
 <img src="https://streak-stats.demolab.com/?user=meeymirita&hide_border=true&background=00000000&ring=A855F7&fire=C084FC&currStreakLabel=A855F7&sideLabels=A855F7&currStreakNum=8B949E&sideNums=8B949E&dates=8B949E&stroke=7C3AED" width="80%" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=meeymirita&bg_color=00000000&color=8B949E&line=A855F7&point=C084FC&area=true&area_color=7C3AED&hide_border=true&title_color=A855F7" width="100%" />
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=meeymirita&bg_color=00000000&color=8B949E&line=A855F7&point=C084FC&area=true&area_color=7C3AED&hide_border=true&title_color=A855F7" width="100%" /> -->
 
 </div>
 
